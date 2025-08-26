@@ -24,5 +24,5 @@ This repository contains Terraform configuration files to create and manage an A
     ```
     terrafrom apply
     ```
-*** You’ll be prompted to confirm (```yes```) — after that, the bucket will be provisioned, and you’ll see the ```bucket_name``` output.***
+***You’ll be prompted to confirm (```yes```) — after that, the bucket will be provisioned, and you’ll see the ```bucket_name``` output.***
 
